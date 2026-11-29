@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T08:45:12+09:00",
-  "checked_at": "2026-11-29T08:45:12+09:00",
+  "generated_at": "2026-11-29T16:40:37+09:00",
+  "checked_at": "2026-11-29T16:40:37+09:00",
   "sources": [
     {
       "name": "ANGLERS しまなみ",
@@ -984,7 +984,7 @@
       "src": "かめや釣具",
       "url": "https://kameya-choka.com/sanyo/",
       "sourceType": "shop",
-      "shore": null,
+      "shore": false,
       "confidence": "shop-report",
       "location_precision": "representative"
     },
@@ -1036,11 +1036,11 @@
       "lat": 34.45,
       "lng": 133.36,
       "area": "福山周辺（店舗公開情報／代表位置）",
-      "cond": "ブレード",
+      "cond": "公開釣果情報",
       "src": "かめや釣具",
       "url": "https://kameya-choka.com/sanyo/",
       "sourceType": "shop",
-      "shore": null,
+      "shore": false,
       "confidence": "shop-report",
       "location_precision": "representative"
     },
