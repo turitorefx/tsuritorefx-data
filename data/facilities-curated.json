@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:28:08+09:00",
+  "generated_at": "2026-11-30T22:59:23+09:00",
   "sources": [
     {
       "name": "ぬるキャン",
@@ -11,7 +11,7 @@
       "name": "エネクスフリート",
       "url": "https://map.enexfleet.com/",
       "ok": true,
-      "count": 40
+      "count": 39
     }
   ],
   "items": [
@@ -1814,19 +1814,6 @@
       "note": "エネクスフリート公式店舗検索",
       "sourceType": "official",
       "sourceUrl": "https://map.enexfleet.com/detail/0000000248/",
-      "approx": false
-    },
-    {
-      "key": "enex:https-map-enexfleet-com-detail-0000000038-",
-      "type": "gas",
-      "kind": "GS",
-      "name": "御所野店",
-      "lat": 39.668593,
-      "lng": 140.165336,
-      "hours": "24/7",
-      "note": "エネクスフリート公式店舗検索",
-      "sourceType": "official",
-      "sourceUrl": "https://map.enexfleet.com/detail/0000000038/",
       "approx": false
     },
     {
