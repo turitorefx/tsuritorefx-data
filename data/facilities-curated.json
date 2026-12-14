@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T22:48:59+09:00",
+  "generated_at": "2026-12-14T10:06:46+09:00",
   "sources": [
     {
       "name": "ぬるキャン",
       "url": "https://null-camp.com/free-camping/",
       "ok": true,
-      "count": 30
+      "count": 35
     },
     {
       "name": "エネクスフリート",
@@ -30,6 +30,20 @@
       "lastChecked": "2026-08"
     },
     {
+      "key": "nullcamp:camp-osaka-2235",
+      "type": "camp",
+      "kind": "無料",
+      "name": "鳥取池緑地・桜の園",
+      "lat": 34.31162,
+      "lng": 135.22811,
+      "hours": "利用条件は公式確認",
+      "note": "大阪府 / ぬるキャン無料掲載",
+      "sourceType": "nullcamp",
+      "sourceUrl": "https://null-camp.com/camp/osaka-2235/",
+      "approx": false,
+      "lastChecked": "2026-07"
+    },
+    {
       "key": "nullcamp:camp-hyogo-2408",
       "type": "camp",
       "kind": "無料",
@@ -40,6 +54,20 @@
       "note": "兵庫県 / ぬるキャン無料掲載",
       "sourceType": "nullcamp",
       "sourceUrl": "https://null-camp.com/camp/hyogo-2408/",
+      "approx": false,
+      "lastChecked": "2026-07"
+    },
+    {
+      "key": "nullcamp:camp-hyogo-2416",
+      "type": "camp",
+      "kind": "無料",
+      "name": "古法華自然公園キャンプ場",
+      "lat": 34.87951,
+      "lng": 134.80698,
+      "hours": "利用条件は公式確認",
+      "note": "兵庫県 / ぬるキャン無料掲載",
+      "sourceType": "nullcamp",
+      "sourceUrl": "https://null-camp.com/camp/hyogo-2416/",
       "approx": false,
       "lastChecked": "2026-07"
     },
@@ -70,6 +98,20 @@
       "sourceUrl": "https://null-camp.com/camp/tottori-2471/",
       "approx": false,
       "lastChecked": "2026-08"
+    },
+    {
+      "key": "nullcamp:camp-okayama-2511",
+      "type": "camp",
+      "kind": "無料",
+      "name": "後山キャンプ場",
+      "lat": 35.17538,
+      "lng": 134.39915,
+      "hours": "利用条件は公式確認",
+      "note": "岡山県 / ぬるキャン無料掲載",
+      "sourceType": "nullcamp",
+      "sourceUrl": "https://null-camp.com/camp/okayama-2511/",
+      "approx": false,
+      "lastChecked": "2026-07"
     },
     {
       "key": "nullcamp:camp-okayama-2553",
@@ -168,6 +210,20 @@
       "sourceUrl": "https://null-camp.com/camp/yamaguchi-2701/",
       "approx": false,
       "lastChecked": "2026-08"
+    },
+    {
+      "key": "nullcamp:camp-fukuoka-2793",
+      "type": "camp",
+      "kind": "無料",
+      "name": "お牧山キャンプ場",
+      "lat": 33.15232,
+      "lng": 130.47502,
+      "hours": "利用条件は公式確認",
+      "note": "福岡県 / ぬるキャン無料掲載",
+      "sourceType": "nullcamp",
+      "sourceUrl": "https://null-camp.com/camp/fukuoka-2793/",
+      "approx": false,
+      "lastChecked": "2026-07"
     },
     {
       "key": "nullcamp:camp-oita-2864",
@@ -348,6 +404,20 @@
       "note": "愛媛県 / ぬるキャン無料掲載",
       "sourceType": "nullcamp",
       "sourceUrl": "https://null-camp.com/camp/ehime-3286/",
+      "approx": false,
+      "lastChecked": "2026-08"
+    },
+    {
+      "key": "nullcamp:camp-ehime-3304",
+      "type": "camp",
+      "kind": "無料",
+      "name": "長曽池公園キャンプ場",
+      "lat": 33.63341,
+      "lng": 132.7899,
+      "hours": "利用条件は公式確認",
+      "note": "愛媛県 / ぬるキャン無料掲載",
+      "sourceType": "nullcamp",
+      "sourceUrl": "https://null-camp.com/camp/ehime-3304/",
       "approx": false,
       "lastChecked": "2026-08"
     },
@@ -611,7 +681,7 @@
       "name": "キョクイチ市場前店",
       "lat": 43.794671,
       "lng": 142.398591,
-      "hours": "07:30-19:00",
+      "hours": "07:30-18:00",
       "note": "エネクスフリート公式店舗検索",
       "sourceType": "official",
       "sourceUrl": "https://map.enexfleet.com/detail/0000000097/",
@@ -699,7 +769,7 @@
       "key": "enex:https-map-enexfleet-com-detail-0000000012-",
       "type": "gas",
       "kind": "GS",
-      "name": "丸新平田店",
+      "name": "らくらくセルフ丸新平田店",
       "lat": 39.247061,
       "lng": 141.887859,
       "hours": "07:00-20:30",
