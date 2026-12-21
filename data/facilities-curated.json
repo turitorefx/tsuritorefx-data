@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T04:38:37+09:00",
+  "generated_at": "2026-12-21T09:30:07+09:00",
   "sources": [
     {
       "name": "ぬるキャン",
@@ -766,19 +766,6 @@
       "approx": false
     },
     {
-      "key": "enex:https-map-enexfleet-com-detail-0000000012-",
-      "type": "gas",
-      "kind": "GS",
-      "name": "らくらくセルフ丸新平田店",
-      "lat": 39.247061,
-      "lng": 141.887859,
-      "hours": "07:00-20:30",
-      "note": "エネクスフリート公式店舗検索",
-      "sourceType": "official",
-      "sourceUrl": "https://map.enexfleet.com/detail/0000000012/",
-      "approx": false
-    },
-    {
       "key": "enex:https-map-enexfleet-com-detail-0000000249-",
       "type": "gas",
       "kind": "GS",
@@ -1023,6 +1010,19 @@
       "note": "エネクスフリート公式店舗検索",
       "sourceType": "official",
       "sourceUrl": "https://map.enexfleet.com/detail/0000000323/",
+      "approx": false
+    },
+    {
+      "key": "enex:https-map-enexfleet-com-detail-0000000066-",
+      "type": "gas",
+      "kind": "GS",
+      "name": "安積PA上り店",
+      "lat": 37.353171,
+      "lng": 140.323779,
+      "hours": "24/7",
+      "note": "エネクスフリート公式店舗検索",
+      "sourceType": "official",
+      "sourceUrl": "https://map.enexfleet.com/detail/0000000066/",
       "approx": false
     }
   ]

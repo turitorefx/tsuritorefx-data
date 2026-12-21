@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T04:23:53+09:00",
-  "checked_at": "2026-12-21T04:23:53+09:00",
+  "generated_at": "2026-12-21T09:29:14+09:00",
+  "checked_at": "2026-12-21T09:29:14+09:00",
   "sources": [
     {
       "name": "ANGLERS しまなみ",
@@ -75,6 +75,20 @@
       "url": "https://www.anglers.co.jp/",
       "sourceType": "shop",
       "shore": null,
+      "confidence": "shop-report",
+      "location_precision": "representative"
+    },
+    {
+      "date": "2026/12/21",
+      "fish": "サゴシ",
+      "lat": 34.45,
+      "lng": 133.36,
+      "area": "福山周辺（店舗公開情報／代表位置）",
+      "cond": "波止",
+      "src": "かめや釣具",
+      "url": "https://kameya-choka.com/sanyo/",
+      "sourceType": "shop",
+      "shore": true,
       "confidence": "shop-report",
       "location_precision": "representative"
     },
@@ -4947,20 +4961,6 @@
       "url": "https://kameya-choka.com/shikoku/",
       "sourceType": "shop",
       "shore": false,
-      "confidence": "shop-report",
-      "location_precision": "representative"
-    },
-    {
-      "date": "2026/11/02",
-      "fish": "サゴシ",
-      "lat": 34.88,
-      "lng": 132.07,
-      "area": "浜田周辺（店舗公開情報／代表位置）",
-      "cond": "サーフ",
-      "src": "かめや釣具",
-      "url": "https://kameya-choka.com/sanin/",
-      "sourceType": "shop",
-      "shore": true,
       "confidence": "shop-report",
       "location_precision": "representative"
     }
