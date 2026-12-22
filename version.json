@@ -1,6 +1,6 @@
 {
-  "schema": "tsuritorefx-data-v1",
-  "updated_at": "2026-12-22T06:10:35+09:00",
+  "schema": "tsuritorefx-data-v2",
+  "updated_at": "2026-12-22T11:44:14+09:00",
   "datasets": {
     "catches": "data/latest-catches.json",
     "facilities": "data/facilities-curated.json",
