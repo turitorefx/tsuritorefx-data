@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T19:24:52+09:00",
-  "checked_at": "2026-12-23T19:24:52+09:00",
+  "generated_at": "2026-12-24T04:07:32+09:00",
+  "checked_at": "2026-12-24T04:07:32+09:00",
   "sources": [
     {
       "name": "ANGLERS しまなみ",
@@ -42,7 +42,7 @@
       "name": "かめや釣具 山陰",
       "url": "https://kameya-choka.com/sanin/",
       "ok": true,
-      "count": 1
+      "count": 3
     },
     {
       "name": "上州屋 釣り情報",
@@ -103,6 +103,34 @@
       "url": "https://kameya-choka.com/sanyo/",
       "sourceType": "shop",
       "shore": null,
+      "confidence": "shop-report",
+      "location_precision": "representative"
+    },
+    {
+      "date": "2026/12/23",
+      "fish": "ブリ",
+      "lat": 34.88,
+      "lng": 132.07,
+      "area": "浜田周辺（店舗公開情報／代表位置）",
+      "cond": "磯",
+      "src": "かめや釣具",
+      "url": "https://kameya-choka.com/sanin/",
+      "sourceType": "shop",
+      "shore": true,
+      "confidence": "shop-report",
+      "location_precision": "representative"
+    },
+    {
+      "date": "2026/12/23",
+      "fish": "ブリ",
+      "lat": 35.393,
+      "lng": 132.687,
+      "area": "大社周辺（店舗公開情報／代表位置）",
+      "cond": "磯",
+      "src": "かめや釣具",
+      "url": "https://kameya-choka.com/sanin/",
+      "sourceType": "shop",
+      "shore": true,
       "confidence": "shop-report",
       "location_precision": "representative"
     },
@@ -4928,34 +4956,6 @@
       "lat": 33.93,
       "lng": 132.2,
       "area": "周防大島（店舗公開情報／代表位置）",
-      "cond": "公開釣果情報",
-      "src": "かめや釣具",
-      "url": "https://kameya-choka.com/sanyo/",
-      "sourceType": "shop",
-      "shore": null,
-      "confidence": "shop-report",
-      "location_precision": "representative"
-    },
-    {
-      "date": "2026/11/03",
-      "fish": "ブリ",
-      "lat": 34.45,
-      "lng": 133.36,
-      "area": "福山周辺（店舗公開情報／代表位置）",
-      "cond": "公開釣果情報",
-      "src": "かめや釣具",
-      "url": "https://kameya-choka.com/sanyo/",
-      "sourceType": "shop",
-      "shore": null,
-      "confidence": "shop-report",
-      "location_precision": "representative"
-    },
-    {
-      "date": "2026/11/03",
-      "fish": "ブリ・サワラ",
-      "lat": 34.45,
-      "lng": 133.36,
-      "area": "福山周辺（店舗公開情報／代表位置）",
       "cond": "公開釣果情報",
       "src": "かめや釣具",
       "url": "https://kameya-choka.com/sanyo/",
