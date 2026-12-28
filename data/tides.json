@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:50:52+09:00",
+  "generated_at": "2026-12-29T07:41:31+09:00",
   "source": "気象庁 潮位表",
   "status": [
     {
@@ -81,31 +81,6 @@
       "lat": 34.1333,
       "lng": 132.9833,
       "days": [
-        {
-          "date": "2026-12-28",
-          "events": [
-            {
-              "type": "high",
-              "time": "0:38",
-              "cm": 311
-            },
-            {
-              "type": "high",
-              "time": "13:53",
-              "cm": 355
-            },
-            {
-              "type": "low",
-              "time": "19:17",
-              "cm": 101
-            },
-            {
-              "type": "low",
-              "time": "6:30",
-              "cm": 2
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "events": [
@@ -205,40 +180,35 @@
               "cm": 267
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "events": [
+            {
+              "type": "low",
+              "time": "11:52",
+              "cm": 165
+            },
+            {
+              "type": "high",
+              "time": "17:44",
+              "cm": 268
+            },
+            {
+              "type": "high",
+              "time": "6:26",
+              "cm": 273
+            }
+          ]
         }
       ],
-      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=28&ms=12&ys=2026&de=01&me=01&ye=2027&stn=M0"
+      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=29&ms=12&ys=2026&de=02&me=01&ye=2027&stn=M0"
     },
     "L0": {
       "name": "今治",
       "lat": 34.0667,
       "lng": 133.0,
       "days": [
-        {
-          "date": "2026-12-28",
-          "events": [
-            {
-              "type": "high",
-              "time": "14:10",
-              "cm": 335
-            },
-            {
-              "type": "high",
-              "time": "1:01",
-              "cm": 298
-            },
-            {
-              "type": "low",
-              "time": "20:08",
-              "cm": 111
-            },
-            {
-              "type": "low",
-              "time": "7:25",
-              "cm": 17
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "events": [
@@ -333,40 +303,40 @@
               "cm": 251
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "events": [
+            {
+              "type": "low",
+              "time": "0:02",
+              "cm": 80
+            },
+            {
+              "type": "low",
+              "time": "12:16",
+              "cm": 157
+            },
+            {
+              "type": "high",
+              "time": "18:03",
+              "cm": 264
+            },
+            {
+              "type": "high",
+              "time": "6:39",
+              "cm": 259
+            }
+          ]
         }
       ],
-      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=28&ms=12&ys=2026&de=01&me=01&ye=2027&stn=L0"
+      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=29&ms=12&ys=2026&de=02&me=01&ye=2027&stn=L0"
     },
     "Q9": {
       "name": "呉",
       "lat": 34.2333,
       "lng": 132.55,
       "days": [
-        {
-          "date": "2026-12-28",
-          "events": [
-            {
-              "type": "high",
-              "time": "0:02",
-              "cm": 307
-            },
-            {
-              "type": "high",
-              "time": "12:58",
-              "cm": 346
-            },
-            {
-              "type": "low",
-              "time": "19:04",
-              "cm": 95
-            },
-            {
-              "type": "low",
-              "time": "6:27",
-              "cm": -5
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "events": [
@@ -466,40 +436,35 @@
               "cm": 140
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "events": [
+            {
+              "type": "low",
+              "time": "11:21",
+              "cm": 162
+            },
+            {
+              "type": "high",
+              "time": "17:06",
+              "cm": 255
+            },
+            {
+              "type": "high",
+              "time": "5:44",
+              "cm": 253
+            }
+          ]
         }
       ],
-      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=28&ms=12&ys=2026&de=01&me=01&ye=2027&stn=Q9"
+      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=29&ms=12&ys=2026&de=02&me=01&ye=2027&stn=Q9"
     },
     "Q8": {
       "name": "広島",
       "lat": 34.35,
       "lng": 132.4667,
       "days": [
-        {
-          "date": "2026-12-28",
-          "events": [
-            {
-              "type": "high",
-              "time": "0:00",
-              "cm": 305
-            },
-            {
-              "type": "high",
-              "time": "12:57",
-              "cm": 344
-            },
-            {
-              "type": "low",
-              "time": "19:03",
-              "cm": 97
-            },
-            {
-              "type": "low",
-              "time": "6:25",
-              "cm": -2
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "events": [
@@ -599,40 +564,35 @@
               "cm": 140
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "events": [
+            {
+              "type": "low",
+              "time": "11:20",
+              "cm": 163
+            },
+            {
+              "type": "high",
+              "time": "17:05",
+              "cm": 254
+            },
+            {
+              "type": "high",
+              "time": "5:43",
+              "cm": 252
+            }
+          ]
         }
       ],
-      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=28&ms=12&ys=2026&de=01&me=01&ye=2027&stn=Q8"
+      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=29&ms=12&ys=2026&de=02&me=01&ye=2027&stn=Q8"
     },
     "UN": {
       "name": "宇野",
       "lat": 34.4833,
       "lng": 133.95,
       "days": [
-        {
-          "date": "2026-12-28",
-          "events": [
-            {
-              "type": "high",
-              "time": "14:43",
-              "cm": 234
-            },
-            {
-              "type": "high",
-              "time": "1:07",
-              "cm": 186
-            },
-            {
-              "type": "low",
-              "time": "21:04",
-              "cm": 85
-            },
-            {
-              "type": "low",
-              "time": "7:46",
-              "cm": 4
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "events": [
@@ -727,40 +687,40 @@
               "cm": 179
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "events": [
+            {
+              "type": "low",
+              "time": "0:37",
+              "cm": 39
+            },
+            {
+              "type": "low",
+              "time": "13:18",
+              "cm": 113
+            },
+            {
+              "type": "high",
+              "time": "18:33",
+              "cm": 177
+            },
+            {
+              "type": "high",
+              "time": "7:33",
+              "cm": 190
+            }
+          ]
         }
       ],
-      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=28&ms=12&ys=2026&de=01&me=01&ye=2027&stn=UN"
+      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=29&ms=12&ys=2026&de=02&me=01&ye=2027&stn=UN"
     },
     "TA": {
       "name": "高松",
       "lat": 34.35,
       "lng": 134.05,
       "days": [
-        {
-          "date": "2026-12-28",
-          "events": [
-            {
-              "type": "high",
-              "time": "0:59",
-              "cm": 182
-            },
-            {
-              "type": "high",
-              "time": "14:41",
-              "cm": 233
-            },
-            {
-              "type": "low",
-              "time": "21:02",
-              "cm": 85
-            },
-            {
-              "type": "low",
-              "time": "7:35",
-              "cm": 4
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "events": [
@@ -855,35 +815,40 @@
               "cm": 179
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "events": [
+            {
+              "type": "low",
+              "time": "0:33",
+              "cm": 37
+            },
+            {
+              "type": "low",
+              "time": "13:22",
+              "cm": 113
+            },
+            {
+              "type": "high",
+              "time": "18:32",
+              "cm": 176
+            },
+            {
+              "type": "high",
+              "time": "7:33",
+              "cm": 192
+            }
+          ]
         }
       ],
-      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=28&ms=12&ys=2026&de=01&me=01&ye=2027&stn=TA"
+      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=29&ms=12&ys=2026&de=02&me=01&ye=2027&stn=TA"
     },
     "MT": {
       "name": "松山",
       "lat": 33.8667,
       "lng": 132.7167,
       "days": [
-        {
-          "date": "2026-12-28",
-          "events": [
-            {
-              "type": "high",
-              "time": "12:30",
-              "cm": 329
-            },
-            {
-              "type": "low",
-              "time": "18:31",
-              "cm": 100
-            },
-            {
-              "type": "low",
-              "time": "5:43",
-              "cm": 2
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "events": [
@@ -983,40 +948,40 @@
               "cm": 137
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "events": [
+            {
+              "type": "low",
+              "time": "10:52",
+              "cm": 158
+            },
+            {
+              "type": "high",
+              "time": "16:34",
+              "cm": 244
+            },
+            {
+              "type": "low",
+              "time": "23:31",
+              "cm": 74
+            },
+            {
+              "type": "high",
+              "time": "5:17",
+              "cm": 244
+            }
+          ]
         }
       ],
-      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=28&ms=12&ys=2026&de=01&me=01&ye=2027&stn=MT"
+      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=29&ms=12&ys=2026&de=02&me=01&ye=2027&stn=MT"
     },
     "QA": {
       "name": "徳山",
       "lat": 34.0333,
       "lng": 131.8,
       "days": [
-        {
-          "date": "2026-12-28",
-          "events": [
-            {
-              "type": "high",
-              "time": "12:07",
-              "cm": 299
-            },
-            {
-              "type": "low",
-              "time": "18:08",
-              "cm": 100
-            },
-            {
-              "type": "high",
-              "time": "23:44",
-              "cm": 259
-            },
-            {
-              "type": "low",
-              "time": "5:27",
-              "cm": 4
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "events": [
@@ -1111,40 +1076,40 @@
               "cm": 131
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "events": [
+            {
+              "type": "low",
+              "time": "10:22",
+              "cm": 151
+            },
+            {
+              "type": "high",
+              "time": "16:01",
+              "cm": 225
+            },
+            {
+              "type": "low",
+              "time": "23:15",
+              "cm": 73
+            },
+            {
+              "type": "high",
+              "time": "4:53",
+              "cm": 217
+            }
+          ]
         }
       ],
-      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=28&ms=12&ys=2026&de=01&me=01&ye=2027&stn=QA"
+      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=29&ms=12&ys=2026&de=02&me=01&ye=2027&stn=QA"
     },
     "ST": {
       "name": "洲本",
       "lat": 34.35,
       "lng": 134.9,
       "days": [
-        {
-          "date": "2026-12-28",
-          "events": [
-            {
-              "type": "high",
-              "time": "10:06",
-              "cm": 127
-            },
-            {
-              "type": "low",
-              "time": "15:18",
-              "cm": 83
-            },
-            {
-              "type": "high",
-              "time": "21:06",
-              "cm": 124
-            },
-            {
-              "type": "low",
-              "time": "3:22",
-              "cm": -1
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "events": [
@@ -1239,40 +1204,30 @@
               "cm": 78
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "events": [
+            {
+              "type": "high",
+              "time": "12:30",
+              "cm": 116
+            },
+            {
+              "type": "low",
+              "time": "22:06",
+              "cm": 41
+            }
+          ]
         }
       ],
-      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=28&ms=12&ys=2026&de=01&me=01&ye=2027&stn=ST"
+      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=29&ms=12&ys=2026&de=02&me=01&ye=2027&stn=ST"
     },
     "UW": {
       "name": "宇和島",
       "lat": 33.2333,
       "lng": 132.55,
       "days": [
-        {
-          "date": "2026-12-28",
-          "events": [
-            {
-              "type": "high",
-              "time": "10:44",
-              "cm": 201
-            },
-            {
-              "type": "low",
-              "time": "16:31",
-              "cm": 86
-            },
-            {
-              "type": "high",
-              "time": "22:09",
-              "cm": 182
-            },
-            {
-              "type": "low",
-              "time": "3:51",
-              "cm": -2
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "events": [
@@ -1367,40 +1322,40 @@
               "cm": 98
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "events": [
+            {
+              "type": "high",
+              "time": "14:26",
+              "cm": 162
+            },
+            {
+              "type": "low",
+              "time": "21:51",
+              "cm": 50
+            },
+            {
+              "type": "high",
+              "time": "3:46",
+              "cm": 146
+            },
+            {
+              "type": "low",
+              "time": "8:36",
+              "cm": 116
+            }
+          ]
         }
       ],
-      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=28&ms=12&ys=2026&de=01&me=01&ye=2027&stn=UW"
+      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=29&ms=12&ys=2026&de=02&me=01&ye=2027&stn=UW"
     },
     "SK": {
       "name": "境",
       "lat": 35.55,
       "lng": 133.25,
       "days": [
-        {
-          "date": "2026-12-28",
-          "events": [
-            {
-              "type": "low",
-              "time": "11:58",
-              "cm": -10
-            },
-            {
-              "type": "high",
-              "time": "19:18",
-              "cm": 11
-            },
-            {
-              "type": "low",
-              "time": "23:44",
-              "cm": 6
-            },
-            {
-              "type": "high",
-              "time": "4:42",
-              "cm": 21
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "events": [
@@ -1495,40 +1450,30 @@
               "cm": 0
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "events": [
+            {
+              "type": "high",
+              "time": "22:05",
+              "cm": 16
+            },
+            {
+              "type": "low",
+              "time": "5:11",
+              "cm": -1
+            }
+          ]
         }
       ],
-      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=28&ms=12&ys=2026&de=01&me=01&ye=2027&stn=SK"
+      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=29&ms=12&ys=2026&de=02&me=01&ye=2027&stn=SK"
     },
     "HA": {
       "name": "浜田",
       "lat": 34.9,
       "lng": 132.0667,
       "days": [
-        {
-          "date": "2026-12-28",
-          "events": [
-            {
-              "type": "low",
-              "time": "10:49",
-              "cm": 1
-            },
-            {
-              "type": "high",
-              "time": "15:03",
-              "cm": 11
-            },
-            {
-              "type": "low",
-              "time": "19:26",
-              "cm": 6
-            },
-            {
-              "type": "high",
-              "time": "2:42",
-              "cm": 48
-            }
-          ]
-        },
         {
           "date": "2026-12-29",
           "events": [
@@ -1623,9 +1568,24 @@
               "cm": 16
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "events": [
+            {
+              "type": "high",
+              "time": "20:31",
+              "cm": 33
+            },
+            {
+              "type": "low",
+              "time": "4:08",
+              "cm": 9
+            }
+          ]
         }
       ],
-      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=28&ms=12&ys=2026&de=01&me=01&ye=2027&stn=HA"
+      "url": "https://www.data.jma.go.jp/kaiyou/db/tide/suisan/suisan.php?LV=DL&S_HILO=on&ds=29&ms=12&ys=2026&de=02&me=01&ye=2027&stn=HA"
     }
   }
 }
