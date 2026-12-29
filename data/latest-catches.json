@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T16:23:06+09:00",
-  "checked_at": "2026-12-29T16:23:06+09:00",
+  "generated_at": "2026-12-30T02:23:39+09:00",
+  "checked_at": "2026-12-30T02:23:39+09:00",
   "sources": [
     {
       "name": "ANGLERS しまなみ",
@@ -18,7 +18,7 @@
       "name": "レジャックス/アングラーズグループ",
       "url": "https://www.anglers.co.jp/",
       "ok": true,
-      "count": 5
+      "count": 0
     },
     {
       "name": "レジャックス 店舗ブログ",
@@ -112,6 +112,20 @@
       "lat": 34.45,
       "lng": 133.36,
       "area": "福山周辺（店舗公開情報／代表位置）",
+      "cond": "公開釣果情報",
+      "src": "かめや釣具",
+      "url": "https://kameya-choka.com/sanyo/",
+      "sourceType": "shop",
+      "shore": null,
+      "confidence": "shop-report",
+      "location_precision": "representative"
+    },
+    {
+      "date": "2026/12/29",
+      "fish": "サゴシ",
+      "lat": 34.58,
+      "lng": 133.93,
+      "area": "岡山沿岸（店舗公開情報／代表位置）",
       "cond": "公開釣果情報",
       "src": "かめや釣具",
       "url": "https://kameya-choka.com/sanyo/",
@@ -611,6 +625,20 @@
       "location_precision": "representative"
     },
     {
+      "date": "2026/12/19",
+      "fish": "サゴシ",
+      "lat": 34.58,
+      "lng": 133.93,
+      "area": "岡山沿岸（店舗公開情報／代表位置）",
+      "cond": "公開釣果情報",
+      "src": "かめや釣具",
+      "url": "https://kameya-choka.com/sanyo/",
+      "sourceType": "shop",
+      "shore": true,
+      "confidence": "shop-report",
+      "location_precision": "representative"
+    },
+    {
       "date": "2026/12/18",
       "fish": "サワラ",
       "lat": 34.58,
@@ -663,6 +691,20 @@
       "url": "https://kameya-choka.com/sanyo/",
       "sourceType": "shop",
       "shore": true,
+      "confidence": "shop-report",
+      "location_precision": "representative"
+    },
+    {
+      "date": "2026/12/18",
+      "fish": "サゴシ",
+      "lat": 34.58,
+      "lng": 133.93,
+      "area": "岡山沿岸（店舗公開情報／代表位置）",
+      "cond": "公開釣果情報",
+      "src": "かめや釣具",
+      "url": "https://kameya-choka.com/sanyo/",
+      "sourceType": "shop",
+      "shore": null,
       "confidence": "shop-report",
       "location_precision": "representative"
     },
@@ -4919,48 +4961,6 @@
       "url": "https://www.point-i.jp/fishing_spot_guides?area_id=0&free_word=&from=&prefecture_id=34&shop_id=82&to=",
       "sourceType": "shop",
       "shore": false,
-      "confidence": "shop-report",
-      "location_precision": "representative"
-    },
-    {
-      "date": "2026/11/06",
-      "fish": "サワラ・サゴシ",
-      "lat": 34.58,
-      "lng": 133.93,
-      "area": "岡山沿岸（店舗公開情報／代表位置）",
-      "cond": "公開釣果情報",
-      "src": "かめや釣具",
-      "url": "https://kameya-choka.com/sanyo/",
-      "sourceType": "shop",
-      "shore": null,
-      "confidence": "shop-report",
-      "location_precision": "representative"
-    },
-    {
-      "date": "2026/11/06",
-      "fish": "サゴシ",
-      "lat": 34.58,
-      "lng": 133.93,
-      "area": "岡山沿岸（店舗公開情報／代表位置）",
-      "cond": "公開釣果情報",
-      "src": "かめや釣具",
-      "url": "https://kameya-choka.com/sanyo/",
-      "sourceType": "shop",
-      "shore": null,
-      "confidence": "shop-report",
-      "location_precision": "representative"
-    },
-    {
-      "date": "2026/11/06",
-      "fish": "ハマチ",
-      "lat": 34.45,
-      "lng": 133.36,
-      "area": "福山周辺（店舗公開情報／代表位置）",
-      "cond": "トップ",
-      "src": "かめや釣具",
-      "url": "https://kameya-choka.com/sanyo/",
-      "sourceType": "shop",
-      "shore": null,
       "confidence": "shop-report",
       "location_precision": "representative"
     }
