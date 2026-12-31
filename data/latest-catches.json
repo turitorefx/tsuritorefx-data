@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T15:47:35+09:00",
-  "checked_at": "2026-12-31T15:47:35+09:00",
+  "generated_at": "2027-01-01T02:19:55+09:00",
+  "checked_at": "2027-01-01T02:19:55+09:00",
   "sources": [
     {
       "name": "ANGLERS しまなみ",
@@ -42,7 +42,7 @@
       "name": "かめや釣具 山陰",
       "url": "https://kameya-choka.com/sanin/",
       "ok": true,
-      "count": 8
+      "count": 10
     },
     {
       "name": "上州屋 釣り情報",
@@ -112,6 +112,34 @@
       "lat": 34.88,
       "lng": 132.07,
       "area": "浜田周辺（店舗公開情報／代表位置）",
+      "cond": "公開釣果情報",
+      "src": "かめや釣具",
+      "url": "https://kameya-choka.com/sanin/",
+      "sourceType": "shop",
+      "shore": null,
+      "confidence": "shop-report",
+      "location_precision": "representative"
+    },
+    {
+      "date": "2026/12/31",
+      "fish": "ブリ",
+      "lat": 34.88,
+      "lng": 132.07,
+      "area": "浜田周辺（店舗公開情報／代表位置）",
+      "cond": "公開釣果情報",
+      "src": "かめや釣具",
+      "url": "https://kameya-choka.com/sanin/",
+      "sourceType": "shop",
+      "shore": null,
+      "confidence": "shop-report",
+      "location_precision": "representative"
+    },
+    {
+      "date": "2026/12/31",
+      "fish": "ヒラマサ・ブリ",
+      "lat": 35.37,
+      "lng": 132.75,
+      "area": "出雲周辺（店舗公開情報／代表位置）",
       "cond": "公開釣果情報",
       "src": "かめや釣具",
       "url": "https://kameya-choka.com/sanin/",
@@ -4931,34 +4959,6 @@
       "cond": "ブレード",
       "src": "かめや釣具",
       "url": "https://kameya-choka.com/sanyo/",
-      "sourceType": "shop",
-      "shore": null,
-      "confidence": "shop-report",
-      "location_precision": "representative"
-    },
-    {
-      "date": "2026/11/08",
-      "fish": "ヒラマサ",
-      "lat": 35.37,
-      "lng": 132.75,
-      "area": "出雲周辺（店舗公開情報／代表位置）",
-      "cond": "波止",
-      "src": "かめや釣具",
-      "url": "https://kameya-choka.com/sanin/",
-      "sourceType": "shop",
-      "shore": true,
-      "confidence": "shop-report",
-      "location_precision": "representative"
-    },
-    {
-      "date": "2026/11/08",
-      "fish": "ブリ・ハマチ・ヤズ",
-      "lat": 34.35,
-      "lng": 134.05,
-      "area": "高松周辺（店舗公開情報／代表位置）",
-      "cond": "公開釣果情報",
-      "src": "かめや釣具",
-      "url": "https://kameya-choka.com/shikoku/",
       "sourceType": "shop",
       "shore": null,
       "confidence": "shop-report",
